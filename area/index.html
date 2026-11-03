@@ -15,10 +15,28 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
 周辺にはさまざまなタイプの宿泊施設があるため、予算や過ごし方に合わせて宿泊エリアをお選びください。</p>
 
 <nav class="area-contents" aria-label="このページの目次">
+  <a href="#area-map">エリアの位置を地図で見る</a>
   <a href="#venues">会場・アクセス</a>
   <a href="#area-comparison">宿泊エリアを比較</a>
   <a href="#area-details">エリアごとの特徴</a>
 </nav>
+
+<section aria-labelledby="area-map">
+<h2 id="area-map">エリアの位置を地図で見る</h2>
+<p>桜坂劇場を中心に、周辺の宿泊エリアを色分けしています。地図で位置を確認し、気になるエリアの特徴をご覧ください。</p>
+<figure class="area-map">
+  <a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener" aria-label="会場・宿泊エリアの地図を拡大する（別タブで開きます）">
+    <img src="{{ '/assets/images/area-map.png' | relative_url }}" alt="桜坂劇場と周辺6エリアの案内図。牧志・国際通りは中央右、平和通り・市場本通りは中央下、松尾は左下、美栄橋は中央上、松山・久茂地は左側、安里・栄町は右側。" width="3200" height="2224">
+  </a>
+  <figcaption><a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener">地図を大きく見る（別タブ）</a></figcaption>
+</figure>
+<ul class="area-map-key" aria-label="地図と各エリアの対応">
+{% for area in site.data.area_guide %}
+  <li><a href="#{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}<span class="area-map-key__position">地図の{{ area.map_position }}</span></a></li>
+{% endfor %}
+</ul>
+<p class="area-note">地図内の徒歩時間はエリア中心付近からの参考値です。下記の会場案内にある最寄り駅からの徒歩時間とは出発点が異なります。実際の宿泊先からの経路はGoogle マップでご確認ください。地図内の「懇親会」はオフィシャルパーティーを指します。</p>
+</section>
 
 <section aria-labelledby="venues">
 <h2 id="venues">会場・アクセス</h2>
@@ -72,7 +90,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
   <thead><tr><th scope="col">エリア</th><th scope="col">利用しやすい駅</th><th scope="col">こんな方に</th></tr></thead>
   <tbody>
   {% for area in site.data.area_guide %}
-    <tr><th scope="row"><a href="#{{ area.name }}"><span class="area-number">{{ area.number }}</span>{{ area.name }}</a></th><td>{{ area.station }}</td><td>{{ area.recommendation }}</td></tr>
+    <tr><th scope="row"><a href="#{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}</a></th><td>{{ area.station }}</td><td>{{ area.recommendation }}</td></tr>
   {% endfor %}
   </tbody>
 </table>
@@ -84,7 +102,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
 <div class="area-cards">
 {% for area in site.data.area_guide %}
   <section class="area-card" aria-labelledby="{{ area.name }}">
-    <h3 id="{{ area.name }}"><span class="area-number">{{ area.number }}</span>{{ area.name }}</h3>
+    <h3 id="{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}</h3>
     {% if area.number == 2 %}<p class="area-card__subtitle">アーケード街と市場の周辺</p>{% endif %}
     <dl>
       <dt>宿泊施設の傾向</dt><dd>{{ area.lodging }}</dd>
