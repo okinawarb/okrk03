@@ -200,9 +200,10 @@ body { font-size: 1rem; }
 .area-venues h3 { margin: 0 0 16px; font-size: 1.15rem; }
 .area-venues h4 { margin: 20px 0 12px; font-size: 1.15rem; line-height: 1.6; }
 .area-venues p { margin: 12px 0; }
-.area-map iframe { display: block; width: 100%; height: 480px; border: 0; border-radius: 8px; background: #eee; }
-.area-map figcaption, .area-note { font-size: .875rem; line-height: 1.8; }
-.area-map figcaption { margin-top: 12px; }
+.area-map-links { margin: 28px 0; padding: 16px 24px; border-left: 2px solid #a68a4b; background: #191713; }
+.area-map-links p { margin: 0; font-weight: bold; }
+.area-map-links li + li { margin-top: 12px; }
+.area-note { font-size: .875rem; line-height: 1.8; }
 .area-comparison table { min-width: 660px; }
 .area-comparison th:first-child { width: 30%; }
 .area-comparison td:nth-child(2) { width: 25%; }
@@ -222,5 +223,4 @@ body { font-size: 1rem; }
   .area-cards { grid-template-columns: 1fr; }
   .area-contents { flex-direction: column; padding: 16px 20px; }
   .area-venues > section, .area-card { padding: 20px; }
-  .area-map iframe { height: 360px; }
 }
