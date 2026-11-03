@@ -227,19 +227,13 @@ body { font-size: 1rem; }
 
 .area-map figcaption { margin-top: 12px; font-size: .875rem; }
 .area-map > a { display: block; border-radius: 8px; }
-.area-map-key { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin: 24px 0; }
-.sponsor-body .area-map-key { padding: 0; list-style: none; }
-.area-map-key a { display: block; height: 100%; padding: 16px; border: 1px solid #655330; border-radius: 8px; background: #191713; }
-.area-map-key__position { display: block; margin-top: 8px; color: #e1d9c9; font-size: .875rem; }
 .area-number[data-area="1"] { color: #ff999d; border-color: #ff999d; }
 .area-number[data-area="2"] { color: #ffc26c; border-color: #ffc26c; }
 .area-number[data-area="3"] { color: #d4ac87; border-color: #d4ac87; }
 .area-number[data-area="4"] { color: #8dc8f3; border-color: #8dc8f3; }
 .area-number[data-area="5"] { color: #b7a0ec; border-color: #b7a0ec; }
 .area-number[data-area="6"] { color: #8cd6b1; border-color: #8cd6b1; }
-@media (max-width: 900px) {
-  .area-map-key { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (max-width: 600px) {
-  .area-map-key { grid-template-columns: 1fr; gap: 12px; }
-}
+
+/* 元画像を保持し、地図より下の説明欄はHTMLのエリア紹介にまとめる。 */
+.area-map__crop { aspect-ratio: 3200 / 1496; overflow: hidden; }
+.area-map__crop img { border-radius: 0; }
