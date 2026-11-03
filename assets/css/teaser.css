@@ -260,9 +260,9 @@ body { font-size: 1rem; }
 /* 地図内の主要ラベルをHTMLで重ね、元画像より大きく表示する。 */
 .area-map__crop { container-type: inline-size; }
 .area-map__label, .area-map__station, .area-map__venue { position: absolute; box-sizing: border-box; color: #29251f; text-align: center; text-decoration: none; }
-.area-map__label { display: flex; align-items: center; gap: .5cqw; min-height: max(12%, 24px); padding: .3cqw .5cqw; border: 2px solid var(--area-color); border-radius: .6cqw; background: #fff; font-size: 1.55cqw; line-height: 1.4; }
+.area-map__label { z-index: 1; display: flex; align-items: center; gap: .5cqw; min-height: max(12%, 24px); padding: .3cqw .5cqw; border: 2px solid var(--area-color); border-radius: .6cqw; background: #fff; font-size: 1.55cqw; line-height: 1.4; }
 .area-map__label strong { flex: 1; font-weight: bold; white-space: nowrap; }
-.area-map__label[data-area="1"] { left: 62%; top: 48%; width: 16%; }
+.area-map__label[data-area="1"] { left: 62%; top: 43%; width: 16%; }
 .area-map__label[data-area="2"] { left: 43.8%; top: 82%; width: 17%; }
 .area-map__label[data-area="3"] { left: 28%; top: 79.8%; width: 15%; }
 .area-map__label[data-area="4"] { left: 41%; top: 14%; width: 16%; }
@@ -286,3 +286,10 @@ body { font-size: 1rem; }
 
 /* 元画像の「懇親会会場」を、新しいラベルとは別に覆う。 */
 .area-map__labels::before { content: ""; position: absolute; left: 53.2%; top: 24.8%; width: 6.5%; height: 3.5%; background: #fcedeb; }
+
+/* 移動したラベルの下に残る原画像の文字を、会場の印を避けて覆う。 */
+.area-map__labels::after { content: ""; position: absolute; left: 62%; top: 54%; width: 13%; height: 4%; background: #fcedeb; }
+
+@container (max-width: 500px) {
+  .area-map__label[data-area="1"] { top: 38%; }
+}
