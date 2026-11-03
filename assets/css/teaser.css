@@ -249,4 +249,4 @@ body { font-size: 1rem; }
 .area-page .area-card__map-button:hover { background: #f4dc9d; color: #191713; }
 .area-page .area-card__map-button:focus-visible { outline: 2px solid #f4dc9d; outline-offset: 4px; }
 
-.area-card[data-area] h3 { color: var(--area-color); }
+.area-card[data-area] h3, .area-card[data-area] dt { color: var(--area-color); }
