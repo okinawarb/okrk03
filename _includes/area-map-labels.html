@@ -1,6 +1,6 @@
 <span class="area-map__labels" aria-hidden="true">
   {% for area in site.data.area_guide %}
-  <span class="area-map__label" data-area="{{ area.number }}"><strong>{{ area.name | remove: '周辺' }}</strong><span>桜坂劇場まで徒歩約{{ area.walking_minutes }}分</span></span>
+  <span class="area-map__label" data-area="{{ area.number }}"><strong>{{ area.name | remove: '周辺' }}</strong></span>
   {% endfor %}
   <span class="area-map__station area-map__station--kencho">県庁前駅</span>
   <span class="area-map__station area-map__station--miebashi">美栄橋駅</span>

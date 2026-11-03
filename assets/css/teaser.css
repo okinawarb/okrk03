@@ -266,9 +266,8 @@ body { font-size: 1rem; }
 /* 地図内の主要ラベルをHTMLで重ね、元画像より大きく表示する。 */
 .area-map__crop { container-type: inline-size; }
 .area-map__label, .area-map__station, .area-map__venue { position: absolute; box-sizing: border-box; color: #29251f; text-align: center; text-decoration: none; }
-.area-map__label { display: flex; flex-direction: column; justify-content: center; min-height: 9.5%; padding: .3cqw .2cqw; border: 2px solid var(--area-color); border-radius: .6cqw; background: #fff; font-size: 1.55cqw; line-height: 1.4; }
+.area-map__label { display: flex; flex-direction: column; justify-content: center; min-height: 12%; padding: .3cqw .2cqw; border: 2px solid var(--area-color); border-radius: .6cqw; background: #fff; font-size: 1.55cqw; line-height: 1.4; }
 .area-map__label strong { font-weight: bold; white-space: nowrap; }
-.area-map__label > span { font-size: 1.2cqw; white-space: nowrap; }
 .area-map__label[data-area="1"] { left: 62%; top: 48%; width: 16%; }
 .area-map__label[data-area="2"] { left: 43.8%; top: 82%; width: 17%; }
 .area-map__label[data-area="3"] { left: 28%; top: 79.8%; width: 15%; }
