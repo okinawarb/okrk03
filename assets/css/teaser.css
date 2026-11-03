@@ -242,4 +242,4 @@ body { font-size: 1rem; }
 .area-map__header p { margin: 0; font-size: .875rem; }
 
 .area-number[data-area] { color: var(--area-color); border-color: var(--area-color); }
-.area-card[data-area] { border-color: var(--area-color); }
+.area-card[data-area] { border-color: var(--area-color); background-color: color-mix(in srgb, #191713 88%, var(--area-color) 12%); }
