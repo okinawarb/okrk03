@@ -290,3 +290,6 @@ body { font-size: 1rem; }
 .area-map__venue--day0 { line-height: 1.15; }
 .area-map__venue--day0 strong { font-size: 1.5cqw; white-space: nowrap; }
 .area-map__venue--party small { font-size: 1.1cqw; }
+
+/* 元画像の「懇親会会場」を、新しいラベルとは別に覆う。 */
+.area-map__labels::before { content: ""; position: absolute; left: 53.2%; top: 24.8%; width: 6.5%; height: 3.5%; background: #fdeeee; }
