@@ -29,6 +29,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
   </header>
   <a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener" class="area-map__crop" aria-label="会場・宿泊エリアの原画像を拡大する（別タブで開きます）">
     <img src="{{ '/assets/images/area-map.png' | relative_url }}" alt="桜坂劇場と周辺6エリアの案内図。1の牧志・国際通りは中央右、2の平和通り・市場本通りは中央下、3の松尾は左下、4の美栄橋は中央上、5の松山・久茂地は左側、6の安里・栄町は右側。" width="3200" height="2224">
+    {% include area-map-labels.html %}
     {% for area in site.data.area_guide %}
     <span class="area-map__number" data-area="{{ area.number }}" aria-hidden="true">{{ area.number }}</span>
     {% endfor %}
@@ -36,7 +37,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
   <figcaption><a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener">原画像を大きく見る（別タブ）</a><br>地図の道路・線路・公園の形状：© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors（ODbL）</a>。</figcaption>
 </figure>
 
-<p class="area-note">地図内の徒歩時間はエリア中心付近からの参考値です。下記の会場案内にある最寄り駅からの徒歩時間とは出発点が異なります。実際の宿泊先からの経路はGoogle マップでご確認ください。地図内の「懇親会」はオフィシャルパーティーを指します。</p>
+<p class="area-note">地図内の徒歩時間はエリア中心付近からの参考値です。下記の会場案内にある最寄り駅からの徒歩時間とは出発点が異なります。実際の宿泊先からの経路はGoogle マップでご確認ください。</p>
 </section>
 
 <section aria-labelledby="area-details">
@@ -48,7 +49,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
     <h3 id="{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}</h3>
     <p class="area-card__subtitle">{% if area.number == 2 %}地図の中央下、オレンジ色で示したアーケード街と市場の周辺です。{% else %}地図の{{ area.map_position }}のエリアです。{% endif %}</p>
     <dl>
-      <dt>{% include area-icon.html name="walk" %}桜坂劇場までの徒歩目安</dt><dd>地図内のエリア中心付近から、約{{ area.walking_minutes }}分です。</dd>
+      <dt>{% include area-icon.html name="walk" %}桜坂劇場までの徒歩目安</dt><dd>エリア中心付近から、約{{ area.walking_minutes }}分です。</dd>
       <dt>{% include area-icon.html name="bed" %}宿泊施設の傾向</dt><dd>{{ area.lodging }}</dd>
       <dt>{% include area-icon.html name="pin" %}特徴</dt><dd>{{ area.feature }}</dd>
       <dt>{% include area-icon.html name="train" %}利用しやすい駅</dt><dd>{{ area.station }}</dd>
