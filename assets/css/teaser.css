@@ -288,7 +288,7 @@ body { font-size: 1rem; }
 .area-map__labels::before { content: ""; position: absolute; left: 53.2%; top: 24.8%; width: 6.5%; height: 3.5%; background: #fcedeb; }
 
 /* 移動したラベルの下に残る原画像の文字を、会場の印を避けて覆う。 */
-.area-map__labels::after { content: ""; position: absolute; left: 62%; top: 54%; width: 13%; height: 4%; background: #fcedeb; }
+.area-map__labels::after { content: ""; position: absolute; left: 62.2%; top: 54%; width: 12.8%; height: 4%; border-radius: 0 0 .75cqw .75cqw; background: #fcedeb; }
 
 @container (max-width: 500px) {
   .area-map__label[data-area="1"] { top: 38%; }
