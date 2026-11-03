@@ -22,14 +22,16 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
 
 <section aria-labelledby="area-map">
 <h2 id="area-map">エリアの位置を地図で見る</h2>
-<p>桜坂劇場を中心に、周辺の宿泊エリアを色分けしています。地図で位置を確認し、気になるエリアの特徴をご覧ください。</p>
+<p>桜坂劇場を中心に、周辺の宿泊エリアを色分けしています。地図の番号は、下のエリア紹介カードの番号と対応しています。位置を確認し、気になるエリアの特徴をご覧ください。</p>
 <figure class="area-map" aria-labelledby="area-map-title">
   <header class="area-map__header">
     <h3 id="area-map-title">沖縄Ruby会議03 会場・宿泊エリアマップ</h3>
-    <p><time datetime="2027-02-20">2027年2月20日（土）</time>・那覇市</p>
   </header>
   <a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener" class="area-map__crop" aria-label="会場・宿泊エリアの原画像を拡大する（別タブで開きます）">
-    <img src="{{ '/assets/images/area-map.png' | relative_url }}" alt="桜坂劇場と周辺6エリアの案内図。牧志・国際通りは中央右、平和通り・市場本通りは中央下、松尾は左下、美栄橋は中央上、松山・久茂地は左側、安里・栄町は右側。" width="3200" height="2224">
+    <img src="{{ '/assets/images/area-map.png' | relative_url }}" alt="桜坂劇場と周辺6エリアの案内図。1の牧志・国際通りは中央右、2の平和通り・市場本通りは中央下、3の松尾は左下、4の美栄橋は中央上、5の松山・久茂地は左側、6の安里・栄町は右側。" width="3200" height="2224">
+    {% for area in site.data.area_guide %}
+    <span class="area-map__number" data-area="{{ area.number }}" aria-hidden="true">{{ area.number }}</span>
+    {% endfor %}
   </a>
   <figcaption><a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener">原画像を大きく見る（別タブ）</a><br>地図の道路・線路・公園の形状：© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors（ODbL）</a>。</figcaption>
 </figure>

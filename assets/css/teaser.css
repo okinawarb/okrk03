@@ -233,7 +233,6 @@ body { font-size: 1rem; }
 .area-map__crop img { position: absolute; top: 0; left: 0; transform: translateY(-8.6330935252%); border-radius: 0; }
 .area-map__header { margin-bottom: 20px; }
 .area-map__header h3 { margin: 0 0 8px; }
-.area-map__header p { margin: 0; font-size: .875rem; }
 
 .area-number[data-area] { color: var(--area-color); border-color: var(--area-color); }
 .area-card[data-area] { border-color: var(--area-color); background-color: color-mix(in srgb, #191713 88%, var(--area-color) 12%); }
@@ -255,3 +254,11 @@ body { font-size: 1rem; }
 .area-page .area-venue__actions a:focus-visible { outline: 2px solid #f4dc9d; outline-offset: 4px; }
 
 .area-venues h3 + p { margin-top: 0; }
+
+.area-map__number { position: absolute; display: flex; align-items: center; justify-content: center; width: clamp(20px, 3.5vw, 42px); aspect-ratio: 1; transform: translate(-50%, -50%); border: 2px solid #fff; border-radius: 50%; background: var(--area-color); color: #191713; box-shadow: 0 1px 4px #0006; font-size: clamp(13px, 2.2vw, 26px); font-weight: bold; line-height: 1; }
+.area-map__number[data-area="1"] { left: 65%; top: 30%; }
+.area-map__number[data-area="2"] { left: 52%; top: 72%; }
+.area-map__number[data-area="3"] { left: 36%; top: 70%; }
+.area-map__number[data-area="4"] { left: 36%; top: 40%; }
+.area-map__number[data-area="5"] { left: 17%; top: 16%; }
+.area-map__number[data-area="6"] { left: 88%; top: 17%; }
