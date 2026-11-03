@@ -234,6 +234,9 @@ body { font-size: 1rem; }
 .area-number[data-area="5"] { color: #b7a0ec; border-color: #b7a0ec; }
 .area-number[data-area="6"] { color: #8cd6b1; border-color: #8cd6b1; }
 
-/* 元画像を保持し、地図より下の説明欄はHTMLのエリア紹介にまとめる。 */
-.area-map__crop { aspect-ratio: 3200 / 1496; overflow: hidden; }
-.area-map__crop img { border-radius: 0; }
+/* 元画像（3200×2224）の上192pxと下728pxを除き、地図部分を表示する。 */
+.area-map__crop { position: relative; aspect-ratio: 3200 / 1304; overflow: hidden; }
+.area-map__crop img { position: absolute; top: 0; left: 0; transform: translateY(-8.6330935252%); border-radius: 0; }
+.area-map__header { margin-bottom: 20px; }
+.area-map__header h3 { margin: 0 0 8px; }
+.area-map__header p { margin: 0; font-size: .875rem; }
