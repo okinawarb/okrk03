@@ -229,7 +229,7 @@ body { font-size: 1rem; }
 .area-map > a { display: block; border-radius: 8px; }
 [data-area="1"] { --area-color: #ff999d; }
 [data-area="2"] { --area-color: #ffc26c; }
-[data-area="3"] { --area-color: #d4ac87; }
+[data-area="3"] { --area-color: #bca69a; }
 [data-area="4"] { --area-color: #8dc8f3; }
 [data-area="5"] { --area-color: #b7a0ec; }
 [data-area="6"] { --area-color: #8cd6b1; }
