@@ -53,7 +53,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
       <dt>利用しやすい駅</dt><dd>{{ area.station }}</dd>
       <dt>こんな方に</dt><dd>{{ area.recommendation }}</dd>
     </dl>
-    <a href="https://www.google.com/maps/search/?api=1&amp;query={{ area.name | prepend: '那覇市 ' | url_encode }}">このエリアをGoogle マップで見る</a>
+    <a class="area-card__map-button" href="https://www.google.com/maps/search/?api=1&amp;query={{ area.name | prepend: '那覇市 ' | url_encode }}">このエリアをGoogle マップで見る</a>
   </section>
 {% endfor %}
 </div>
