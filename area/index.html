@@ -42,7 +42,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
 <h2 id="area-details">エリアごとの特徴</h2>
 <div class="area-cards">
 {% for area in site.data.area_guide %}
-  <section class="area-card" aria-labelledby="{{ area.name }}">
+  <section class="area-card" data-area="{{ area.number }}" aria-labelledby="{{ area.name }}">
     <h3 id="{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}</h3>
     <p class="area-card__subtitle">地図の{{ area.map_position }}のエリアです。</p>
     {% if area.number == 2 %}<p class="area-card__subtitle">アーケード街と市場の周辺です。</p>{% endif %}

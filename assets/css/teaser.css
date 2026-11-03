@@ -227,12 +227,12 @@ body { font-size: 1rem; }
 
 .area-map figcaption { margin-top: 12px; font-size: .875rem; }
 .area-map > a { display: block; border-radius: 8px; }
-.area-number[data-area="1"] { color: #ff999d; border-color: #ff999d; }
-.area-number[data-area="2"] { color: #ffc26c; border-color: #ffc26c; }
-.area-number[data-area="3"] { color: #d4ac87; border-color: #d4ac87; }
-.area-number[data-area="4"] { color: #8dc8f3; border-color: #8dc8f3; }
-.area-number[data-area="5"] { color: #b7a0ec; border-color: #b7a0ec; }
-.area-number[data-area="6"] { color: #8cd6b1; border-color: #8cd6b1; }
+[data-area="1"] { --area-color: #ff999d; }
+[data-area="2"] { --area-color: #ffc26c; }
+[data-area="3"] { --area-color: #d4ac87; }
+[data-area="4"] { --area-color: #8dc8f3; }
+[data-area="5"] { --area-color: #b7a0ec; }
+[data-area="6"] { --area-color: #8cd6b1; }
 
 /* 元画像（3200×2224）の上192pxと下728pxを除き、地図部分を表示する。 */
 .area-map__crop { position: relative; aspect-ratio: 3200 / 1304; overflow: hidden; }
@@ -240,3 +240,6 @@ body { font-size: 1rem; }
 .area-map__header { margin-bottom: 20px; }
 .area-map__header h3 { margin: 0 0 8px; }
 .area-map__header p { margin: 0; font-size: .875rem; }
+
+.area-number[data-area] { color: var(--area-color); border-color: var(--area-color); }
+.area-card[data-area] { border-color: var(--area-color); }
