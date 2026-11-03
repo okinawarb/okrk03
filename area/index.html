@@ -44,8 +44,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
 {% for area in site.data.area_guide %}
   <section class="area-card" data-area="{{ area.number }}" aria-labelledby="{{ area.name }}">
     <h3 id="{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}</h3>
-    <p class="area-card__subtitle">地図の{{ area.map_position }}のエリアです。</p>
-    {% if area.number == 2 %}<p class="area-card__subtitle">アーケード街と市場の周辺です。</p>{% endif %}
+    <p class="area-card__subtitle">地図の{{ area.map_position }}のエリアです。{% if area.number == 2 %}アーケード街と市場の周辺です。{% endif %}</p>
     <dl>
       <dt>桜坂劇場までの徒歩目安</dt><dd>地図内のエリア中心付近から、約{{ area.walking_minutes }}分です。</dd>
       <dt>宿泊施設の傾向</dt><dd>{{ area.lodging }}</dd>
