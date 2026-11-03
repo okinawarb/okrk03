@@ -30,9 +30,6 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
   <a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener" class="area-map__crop" aria-label="会場・宿泊エリアの原画像を拡大する（別タブで開きます）">
     <img src="{{ '/assets/images/area-map.png' | relative_url }}" alt="桜坂劇場と周辺6エリアの案内図。1の牧志・国際通りは中央右、2の平和通り・市場本通りは中央下、3の松尾は左下、4の美栄橋は中央上、5の松山・久茂地は左側、6の安里・栄町は右側。" width="3200" height="2224">
     {% include area-map-labels.html %}
-    {% for area in site.data.area_guide %}
-    <span class="area-map__number" data-area="{{ area.number }}" aria-hidden="true">{{ area.number }}</span>
-    {% endfor %}
   </a>
   <figcaption><a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener">原画像を大きく見る（別タブ）</a><br>地図の道路・線路・公園の形状：© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors（ODbL）</a>。</figcaption>
 </figure>
