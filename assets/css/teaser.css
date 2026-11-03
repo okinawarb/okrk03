@@ -250,3 +250,6 @@ body { font-size: 1rem; }
 .area-page .area-card__map-button:focus-visible { outline: 2px solid #f4dc9d; outline-offset: 4px; }
 
 .area-card[data-area] h3, .area-card[data-area] dt { color: var(--area-color); }
+
+.area-card dt { display: flex; align-items: center; gap: .5em; }
+.area-card__icon { display: block; flex: 0 0 20px; width: 20px; height: 20px; }

@@ -46,11 +46,11 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
     <h3 id="{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}</h3>
     <p class="area-card__subtitle">{% if area.number == 2 %}地図の中央下、オレンジ色で示したアーケード街と市場の周辺です。{% else %}地図の{{ area.map_position }}のエリアです。{% endif %}</p>
     <dl>
-      <dt>桜坂劇場までの徒歩目安</dt><dd>地図内のエリア中心付近から、約{{ area.walking_minutes }}分です。</dd>
-      <dt>宿泊施設の傾向</dt><dd>{{ area.lodging }}</dd>
-      <dt>特徴</dt><dd>{{ area.feature }}</dd>
-      <dt>利用しやすい駅</dt><dd>{{ area.station }}</dd>
-      <dt>こんな方に</dt><dd>{{ area.recommendation }}</dd>
+      <dt>{% include area-icon.html name="walk" %}桜坂劇場までの徒歩目安</dt><dd>地図内のエリア中心付近から、約{{ area.walking_minutes }}分です。</dd>
+      <dt>{% include area-icon.html name="bed" %}宿泊施設の傾向</dt><dd>{{ area.lodging }}</dd>
+      <dt>{% include area-icon.html name="pin" %}特徴</dt><dd>{{ area.feature }}</dd>
+      <dt>{% include area-icon.html name="train" %}利用しやすい駅</dt><dd>{{ area.station }}</dd>
+      <dt>{% include area-icon.html name="person" %}こんな方に</dt><dd>{{ area.recommendation }}</dd>
     </dl>
     <a class="area-card__map-button" href="https://www.google.com/maps/search/?api=1&amp;query={{ area.name | prepend: '那覇市 ' | url_encode }}">このエリアをGoogle マップで見る</a>
   </section>
