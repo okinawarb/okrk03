@@ -18,7 +18,6 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
   <a href="#area-map">エリアの位置を地図で見る</a>
   <a href="#area-details">エリアごとの特徴</a>
   <a href="#venues">会場・アクセス</a>
-  <a href="#area-comparison">宿泊エリアを比較</a>
 </nav>
 
 <section aria-labelledby="area-map">
@@ -40,6 +39,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
 
 <section aria-labelledby="area-details">
 <h2 id="area-details">エリアごとの特徴</h2>
+<p>会場への近さ、駅からの移動、街歩きなど、滞在中の過ごし方に合わせてお選びください。利用しやすい駅はエリアごとの目安です。宿泊施設に最も近い駅は、施設のアクセス案内をご確認ください。</p>
 <div class="area-cards">
 {% for area in site.data.area_guide %}
   <section class="area-card" data-area="{{ area.number }}" aria-labelledby="{{ area.name }}">
@@ -56,6 +56,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
   </section>
 {% endfor %}
 </div>
+<p>宿泊料金は日程や予約状況によって変動します。エリア名は宿泊先を探す際の目安で、行政上の境界を示すものではありません。</p>
 </section>
 
 <section aria-labelledby="venues">
@@ -92,25 +93,7 @@ description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平�
 </section>
 
 
-<section aria-labelledby="area-comparison">
-<h2 id="area-comparison">宿泊エリアを比較</h2>
-<p>会場への近さ、駅からの移動、街歩きなど、滞在中の過ごし方に合わせてお選びください。</p>
-<p class="area-note" id="comparison-help">表は横にスクロールできます。駅はエリアごとの目安です。宿泊施設に最も近い駅は、施設のアクセス案内をご確認ください。</p>
-<div class="sponsor-table area-comparison" role="region" aria-labelledby="area-comparison" aria-describedby="comparison-help" tabindex="0">
-<table>
-  <caption class="visually-hidden">宿泊エリアと利用しやすい駅、過ごし方の比較</caption>
-  <thead><tr><th scope="col">エリア</th><th scope="col">利用しやすい駅</th><th scope="col">こんな方に</th></tr></thead>
-  <tbody>
-  {% for area in site.data.area_guide %}
-    <tr><th scope="row"><a href="#{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}</a></th><td>{{ area.station }}</td><td>{{ area.recommendation }}</td></tr>
-  {% endfor %}
-  </tbody>
-</table>
-</div>
-</section>
 
-
-<p>宿泊料金は日程や予約状況によって変動します。エリア名は宿泊先を探す際の目安で、行政上の境界を示すものではありません。</p>
 
       </article>
       <a class="sponsor-back" href="{{ '/' | relative_url }}">トップへ戻る</a>
