@@ -253,3 +253,9 @@ body { font-size: 1rem; }
 
 .area-card dt { display: flex; align-items: center; gap: .5em; }
 .area-card__icon { display: block; flex: 0 0 20px; width: 20px; height: 20px; }
+
+.area-venues > section { display: flex; flex-direction: column; }
+.area-venue__actions { display: grid; gap: 12px; margin-top: auto; padding-top: 16px; }
+.area-page .area-venue__actions a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 16px; border: 1px solid #d6b36b; border-radius: 6px; background: #d6b36b; color: #191713; font-weight: bold; line-height: 1.6; text-align: center; text-decoration: none; }
+.area-page .area-venue__actions a:hover { background: #f4dc9d; color: #191713; }
+.area-page .area-venue__actions a:focus-visible { outline: 2px solid #f4dc9d; outline-offset: 4px; }
