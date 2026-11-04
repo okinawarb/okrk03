@@ -261,12 +261,13 @@ body { font-size: 1rem; }
 .area-map__crop { container-type: inline-size; }
 .area-map__label, .area-map__station, .area-map__venue { position: absolute; box-sizing: border-box; color: #29251f; text-align: center; text-decoration: none; }
 .area-map__label { z-index: 1; display: flex; align-items: center; gap: .5cqw; min-height: max(12%, 24px); padding: .3cqw .5cqw; border: 2px solid var(--area-color); border-radius: .6cqw; background: #fff; font-size: 1.55cqw; line-height: 1.4; }
+.area-map__label:not([data-area="6"]) { width: max(13.5%, calc(24px + 9cqw)); gap: .35cqw; padding-inline: .3cqw; }
 .area-map__label strong { flex: 1; font-weight: bold; white-space: nowrap; }
-.area-map__label[data-area="1"] { left: 62%; top: 43%; width: 16%; }
-.area-map__label[data-area="2"] { left: 43.8%; top: 82%; width: 17%; }
-.area-map__label[data-area="3"] { left: 28%; top: 79.8%; width: 15%; }
-.area-map__label[data-area="4"] { left: 34%; top: 34%; width: 16%; }
-.area-map__label[data-area="5"] { left: 5.8%; top: 75.4%; width: 16%; }
+.area-map__label[data-area="1"] { left: 62%; top: 43%; }
+.area-map__label[data-area="2"] { left: 43.8%; top: 82%; }
+.area-map__label[data-area="3"] { left: 28%; top: 79.8%; }
+.area-map__label[data-area="4"] { left: 34%; top: 34%; }
+.area-map__label[data-area="5"] { left: 5.8%; top: 75.4%; }
 .area-map__label[data-area="6"] { left: 83%; top: 47.5%; width: 16%; }
 .area-map__station { padding: .1cqw .3cqw; background: #fff; color: #17649b; font-size: 1.6cqw; font-weight: bold; line-height: 1.4; white-space: nowrap; }
 .area-map__station--kencho { left: 17.4%; top: 70.4%; }
@@ -288,12 +289,15 @@ body { font-size: 1rem; }
 /* 元画像の「懇親会会場」を、新しいラベルとは別に覆う。 */
 .area-map__labels::before { content: ""; position: absolute; left: 53.2%; top: 24.8%; width: 6.5%; height: 3.5%; background: #fcedeb; }
 
-/* 移動したラベルの下に残る原画像の文字を、会場の印を避けて覆う。 */
-.area-map__labels::after { content: ""; position: absolute; left: 62.2%; top: 54%; width: 12.8%; height: 4%; border-radius: 0 0 .75cqw .75cqw; background: #fcedeb; }
 
 @container (max-width: 500px) {
   .area-map__label[data-area="1"] { top: 38%; }
 }
 
-/* 元の美栄橋ラベルだけを覆い、移動先のラベルと分離する。 */
-.area-map__old-miebashi-label { position: absolute; left: 41.7%; top: 16.2%; width: 12.6%; height: 9.6%; border-radius: .6cqw; background: #e9f4fb; }
+/* 元画像のラベルは、表示ラベルの幅や位置とは独立して覆う。 */
+.area-map__original-label-mask { position: absolute; border-radius: .75cqw; }
+.area-map__original-label-mask[data-area="1"] { left: 62.2%; top: 48.7%; width: 12.8%; height: 9.3%; background: #fcedeb; }
+.area-map__original-label-mask[data-area="2"] { left: 44%; top: 82%; width: 15.7%; height: 9.5%; background: #fff4e1; }
+.area-map__original-label-mask[data-area="3"] { left: 29.3%; top: 79.8%; width: 12.5%; height: 9.5%; background: #f4eee6; }
+.area-map__original-label-mask[data-area="4"] { left: 41.7%; top: 16.2%; width: 12.6%; height: 9.6%; background: #e9f4fb; }
+.area-map__original-label-mask[data-area="5"] { left: 6.4%; top: 75.4%; width: 12.6%; height: 9.5%; background: #f1edf8; }
