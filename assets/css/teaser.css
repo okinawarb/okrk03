@@ -265,7 +265,7 @@ body { font-size: 1rem; }
 .area-map__label[data-area="1"] { left: 62%; top: 43%; width: 16%; }
 .area-map__label[data-area="2"] { left: 43.8%; top: 82%; width: 17%; }
 .area-map__label[data-area="3"] { left: 28%; top: 79.8%; width: 15%; }
-.area-map__label[data-area="4"] { left: 41%; top: 14%; width: 16%; }
+.area-map__label[data-area="4"] { left: 34%; top: 34%; width: 16%; }
 .area-map__label[data-area="5"] { left: 5.8%; top: 75.4%; width: 16%; }
 .area-map__label[data-area="6"] { left: 83%; top: 47.5%; width: 16%; }
 .area-map__station { padding: .1cqw .3cqw; background: #fff; color: #17649b; font-size: 1.6cqw; font-weight: bold; line-height: 1.4; white-space: nowrap; }
@@ -276,8 +276,9 @@ body { font-size: 1rem; }
 .area-map__venue { background: #fcedeb; padding: .1cqw .3cqw; line-height: 1.3; font-size: 2cqw; }
 .area-map__venue strong, .area-map__venue small { display: block; }
 .area-map__venue small { color: #b52320; font-size: 1.25cqw; font-weight: bold; white-space: nowrap; }
-.area-map__venue--day0 { left: 1%; top: 22.4%; width: 20%; background: linear-gradient(to right, #fff 17.5%, #f1edf8 17.5%); }
-.area-map__venue--main { left: 65.6%; top: 66%; width: 10.5%; }
+.area-map__venue--day0 { left: 1%; top: 22.4%; width: 18%; background: linear-gradient(to right, #fff 19.45%, #f1edf8 19.45%); }
+.area-map__venue--main { left: 65.6%; top: 66%; width: 10.5%; isolation: isolate; background: transparent; }
+.area-map__venue--main::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #fcedeb; clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%, 0 28%); }
 .area-map__venue--party { left: 52%; top: 25%; width: 14%; }
 
 .area-map__venue--day0 { line-height: 1.15; }
@@ -293,3 +294,6 @@ body { font-size: 1rem; }
 @container (max-width: 500px) {
   .area-map__label[data-area="1"] { top: 38%; }
 }
+
+/* 元の美栄橋ラベルだけを覆い、移動先のラベルと分離する。 */
+.area-map__old-miebashi-label { position: absolute; left: 41.7%; top: 16.2%; width: 12.6%; height: 9.6%; border-radius: .6cqw; background: #e9f4fb; }

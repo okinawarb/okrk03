@@ -1,4 +1,5 @@
 <span class="area-map__labels" aria-hidden="true">
+  <span class="area-map__old-miebashi-label"></span>
   {% for area in site.data.area_guide %}
   <span class="area-map__label" data-area="{{ area.number }}"><span class="area-map__number" data-area="{{ area.number }}">{{ area.number }}</span><strong>{{ area.name | remove: '周辺' | replace: '・', '・<br>' }}</strong></span>
   {% endfor %}
