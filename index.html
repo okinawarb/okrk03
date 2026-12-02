@@ -18,12 +18,8 @@ layout: default
         </a>
       </section>
       <nav class="teaser__actions" aria-label="募集情報">
-        {% if site.cfp_url %}
-        <a class="teaser__sponsor" href="{{ site.cfp_url | escape }}" target="_blank" rel="noopener noreferrer">プロポーザル募集</a>
-        {% else %}
-        <span class="teaser__sponsor" role="link" aria-disabled="true">プロポーザル募集</span>
-        {% endif %}
-        <a class="teaser__sponsor" href="{{ '/sponsors/' | relative_url }}">スポンサー募集</a>
+        <a class="teaser__sponsor" href="{{ '/news/applications-closed/' | relative_url }}">登壇応募（終了）</a>
+        <a class="teaser__sponsor" href="{{ '/sponsors/' | relative_url }}">スポンサー募集（終了）</a>
       </nav>
       <section class="teaser-news" aria-labelledby="news-title">
         <h2 id="news-title">お知らせ</h2>
