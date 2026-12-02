@@ -17,10 +17,10 @@ layout: default
           <span class="teaser-keynote__handle">@tompng</span>
         </a>
       </section>
-      <nav class="teaser__actions" aria-label="募集情報">
-        <a class="teaser__sponsor" href="{{ '/news/applications-closed/' | relative_url }}">登壇応募（終了）</a>
-        <a class="teaser__sponsor" href="{{ '/sponsors/' | relative_url }}">スポンサー募集（終了）</a>
-      </nav>
+      <div class="teaser__actions">
+        <span>登壇応募（終了）</span>
+        <span>スポンサー募集（終了）</span>
+      </div>
       <section class="teaser-news" aria-labelledby="news-title">
         <h2 id="news-title">お知らせ</h2>
         {% if site.posts.size > 0 %}
