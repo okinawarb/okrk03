@@ -64,6 +64,7 @@ body { font-size: 1rem; }
   text-decoration: none;
 }
 .teaser__sponsor:hover { background: #d6b36b; color: #000; }
+.teaser__notice { margin: 28px auto 0; font-size: clamp(14px, 3.5vw, 16px); line-height: 1.9; text-align: center; }
 .teaser__actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; max-width: 400px; margin: 28px auto 0; }
 .teaser__actions .teaser__sponsor { margin-top: 0; padding-inline: clamp(8px, 3vw, 28px); font-size: clamp(12px, 4vw, 16px); white-space: nowrap; background-color: #b52c2f; }
 .teaser__actions .teaser__sponsor:hover { background-color: #922326; color: #f4dc9d; }
@@ -116,6 +117,7 @@ body { font-size: 1rem; }
 .teaser__sponsor:focus-visible, .teaser-footer a:focus-visible { outline: 2px solid #d6b36b; outline-offset: 5px; }
 .teaser-footer { margin-top: auto; padding: 28px 24px 32px; color: #a89e89; text-align: center; }
 .teaser-footer p { max-width: 880px; margin: 0 auto; font-family: sans-serif; font-size: 11px; line-height: 1.9; }
+.teaser-footer__links { margin-bottom: 20px; font-family: sans-serif; font-size: 14px; line-height: 1.8; }
 .teaser-footer a { color: inherit; text-underline-offset: 3px; }
 .teaser-footer a:hover { color: #d6b36b; }
 @media (prefers-reduced-motion: reduce) {
@@ -132,6 +134,7 @@ body { font-size: 1rem; }
 .sponsor-main { max-width: 1100px; margin: 0 auto; padding: 40px 24px 64px; }
 .sponsor-main h1 { margin: 0 0 56px; padding-bottom: 36px; border-bottom: 1px solid #493c24; color: #d6b36b; font-family: "Yu Mincho", "Hiragino Mincho ProN", serif; font-size: clamp(28px, 5vw, 48px); text-align: center; }
 .sponsor-body { font-size: 1rem; line-height: 1.9; overflow-wrap: anywhere; }
+.sponsor-notice { margin: 0; padding: 20px 24px; border: 1px solid #71603d; border-radius: 4px; background: rgb(214 179 107 / 10%); color: #f0d79e; text-align: center; }
 .sponsor-body :is(h2, h3, h4, h5, h6) { font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif; font-weight: 700; line-height: 1.6; }
 .sponsor-body h2 { margin: 56px 0 24px; padding-left: 16px; border-left: 2px solid #d6b36b; color: #d6b36b; font-size: clamp(23px, 3vw, 30px); }
 .sponsor-body h3 { margin: 32px 0 16px; color: #d6b36b; font-size: 20px; }
