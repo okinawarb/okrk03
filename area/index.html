@@ -1,79 +1,99 @@
 ---
 layout: default
-body_class: sponsor-page
+body_class: sponsor-page area-page
 title: 会場・宿泊エリア案内
-description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平和通り・市場本通り、松尾、美栄橋、安里・栄町、松山・久茂地）とアクセスの目安をご案内します。
+og_image: /assets/images/news/area-guide.png
+og_image_alt: 沖縄Ruby会議03 会場・宿泊エリア案内。那覇・桜坂劇場へのアクセスと6つの宿泊エリア。
+description: 桜坂劇場周辺の宿泊エリア（牧志・国際通り、平和通り・市場本通り、松尾、美栄橋、松山・久茂地、安里・栄町）とアクセスの目安をご案内します。
 ---
 {% include header.html %}
     <main class="sponsor-main">
-      <h1>会場・宿泊エリア案内</h1>
       <article class="sponsor-body">
+      <h1>会場・宿泊エリア案内</h1>
 
-<p>沖縄Ruby会議の会場「桜坂劇場」は、那覇市の国際通り近くにあります。<br>
+<p>沖縄Ruby会議03の会場「桜坂劇場」は、那覇市の国際通り近くにあります。<br>
 周辺にはさまざまなタイプの宿泊施設があるため、予算や過ごし方に合わせて宿泊エリアをお選びください。</p>
 
-<figure class="area-map">
-  <img src="{{ '/assets/images/area-map.png' | relative_url }}" alt="桜坂劇場を中心とした那覇市内の宿泊エリア案内図。牧志・国際通り、平和通り・市場本通り、松尾、美栄橋、松山・久茂地、安里・栄町の各エリアを示しています。" width="3200" height="2224" loading="lazy">
+<nav class="area-contents" aria-label="このページの目次">
+  <a href="#area-map">エリアの位置を地図で見る</a>
+  <a href="#area-details">エリアごとの特徴</a>
+  <a href="#venues">会場・アクセス</a>
+</nav>
+
+<section aria-labelledby="area-map">
+<h2 id="area-map">エリアの位置を地図で見る</h2>
+<p>桜坂劇場を中心に、周辺の宿泊エリアを色分けしています。地図の番号は、下のエリア紹介カードの番号と対応しています。位置を確認し、気になるエリアの特徴をご覧ください。</p>
+<figure class="area-map" aria-labelledby="area-map-title">
+  <header class="area-map__header">
+    <h3 id="area-map-title">沖縄Ruby会議03 会場・宿泊エリアマップ</h3>
+  </header>
+  <a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener" class="area-map__crop" aria-label="会場・宿泊エリアの原画像を拡大する（別タブで開きます）">
+    <img src="{{ '/assets/images/area-map.png' | relative_url }}" alt="桜坂劇場と周辺6エリアの案内図。1の牧志・国際通りは中央右、2の平和通り・市場本通りは中央下、3の松尾は左下、4の美栄橋は中央上、5の松山・久茂地は左側、6の安里・栄町は右側。" width="3200" height="2224">
+    {% include area-map-labels.html %}
+  </a>
+  <figcaption><a href="{{ '/assets/images/area-map.png' | relative_url }}" target="_blank" rel="noopener">原画像を大きく見る（別タブ）</a><br>地図の道路・線路・公園の形状：© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap contributors（ODbL）</a>。</figcaption>
 </figure>
 
-<h2 id="牧志・国際通り周辺">牧志・国際通り周辺</h2>
+<p class="area-note">エリア紹介カードの徒歩時間は、エリア中心付近からの参考値です。下記の会場案内にある最寄り駅からの徒歩時間とは出発点が異なります。実際の宿泊先からの経路はGoogle マップでご確認ください。</p>
+</section>
 
-<ul>
-  <li>価格帯：ビジネスホテルを中心に幅広い選択肢</li>
-  <li>特徴：飲食店やお土産店が充実。本会議や懇親会への移動に便利</li>
-  <li>アクセス：桜坂劇場まで徒歩約5〜10分</li>
-  <li>おすすめ：会場への近さを重視する方</li>
-</ul>
+<section aria-labelledby="area-details">
+<h2 id="area-details">エリアごとの特徴</h2>
+<p>会場への近さ、駅からの移動、街歩きなど、滞在中の過ごし方に合わせてお選びください。利用しやすい駅はエリアごとの目安です。宿泊施設に最も近い駅は、施設のアクセス案内をご確認ください。</p>
+<div class="area-cards">
+{% for area in site.data.area_guide %}
+  <section class="area-card" data-area="{{ area.number }}" aria-labelledby="{{ area.name }}">
+    <h3 id="{{ area.name }}"><span class="area-number" data-area="{{ area.number }}">{{ area.number }}</span>{{ area.name }}</h3>
+    <p class="area-card__subtitle">{% if area.number == 2 %}地図の中央下、オレンジ色で示したアーケード街と市場の周辺です。{% else %}地図の{{ area.map_position }}のエリアです。{% endif %}</p>
+    <dl>
+      <dt>{% include area-icon.html name="walk" %}桜坂劇場までの徒歩目安</dt><dd>エリア中心付近から、約{{ area.walking_minutes }}分です。</dd>
+      <dt>{% include area-icon.html name="bed" %}宿泊施設の傾向</dt><dd>{{ area.lodging }}</dd>
+      <dt>{% include area-icon.html name="pin" %}特徴</dt><dd>{{ area.feature }}</dd>
+      <dt>{% include area-icon.html name="train" %}利用しやすい駅</dt><dd>{{ area.station }}</dd>
+      <dt>{% include area-icon.html name="person" %}こんな方に</dt><dd>{{ area.recommendation }}</dd>
+    </dl>
+    <a class="area-card__map-button" href="https://www.google.com/maps/search/?api=1&amp;query={{ area.name | prepend: '那覇市 ' | url_encode }}">このエリアをGoogle マップで見る</a>
+  </section>
+{% endfor %}
+</div>
+<p>宿泊料金は日程や予約状況によって変動します。エリア名は宿泊先を探す際の目安で、行政上の境界を示すものではありません。</p>
+</section>
 
-<h2 id="平和通り・市場本通り周辺">平和通り・市場本通り周辺（アーケード街）</h2>
-
-<ul>
-  <li>価格帯：ゲストハウスやホステルなど、リーズナブルな宿泊施設も</li>
-  <li>特徴：アーケード商店街や公設市場があり、街歩きや食事を楽しめる</li>
-  <li>アクセス：桜坂劇場まで徒歩約5〜15分</li>
-  <li>おすすめ：宿泊費を抑えたい方、沖縄の街並みを楽しみたい方</li>
-</ul>
-
-<h2 id="松尾周辺">松尾周辺</h2>
-
-<ul>
-  <li>価格帯：ホテルの選択肢が豊富</li>
-  <li>特徴：ゆいレール県庁前駅や国際通りに近く、プレチェックイン（Day 0）会場と本会議会場の中間あたり</li>
-  <li>アクセス：桜坂劇場まで徒歩約10〜15分</li>
-  <li>おすすめ：本会議とプレチェックイン（Day 0）の両方に行きやすい場所を選びたい方</li>
-</ul>
-
-<h2 id="美栄橋周辺">美栄橋周辺</h2>
-
-<ul>
-  <li>価格帯：リーズナブルなホテルから高価格帯まで幅広い</li>
-  <li>特徴：ゆいレール美栄橋駅があり、空港からの移動にも便利</li>
-  <li>アクセス：桜坂劇場まで徒歩約15〜20分</li>
-  <li>おすすめ：交通の利便性やホテルの選択肢を重視する方</li>
-</ul>
-
-<h2 id="安里・栄町周辺">安里・栄町周辺</h2>
-
-<ul>
-  <li>価格帯：比較的リーズナブルな宿泊施設も選べる</li>
-  <li>特徴：地元の飲食店が集まる栄町市場があり、沖縄の夜を楽しめる</li>
-  <li>アクセス：桜坂劇場まで徒歩約15〜25分</li>
-  <li>おすすめ：地元の飲食店を楽しみたい方</li>
-</ul>
-
-<h2 id="松山・久茂地周辺">松山・久茂地周辺</h2>
-
-<ul>
-  <li>価格帯：ビジネスホテルを中心に幅広い選択肢</li>
-  <li>特徴：飲食店が多く、プレチェックイン（Day 0）会場へのアクセスに便利</li>
-  <li>アクセス：桜坂劇場まで徒歩約20〜30分</li>
-  <li>おすすめ：プレチェックイン（Day 0）から参加する方、夜の交流を楽しみたい方</li>
-</ul>
+<section aria-labelledby="venues">
+<h2 id="venues">会場・アクセス</h2>
+<p>那覇空港からは、ゆいレールで牧志駅へ。牧志駅から本会議会場の桜坂劇場までは徒歩6分です（桜坂劇場の公式案内）。運行情報は<a href="https://www.yui-rail.co.jp/">ゆいレール公式サイト</a>をご確認ください。</p>
+<div class="area-venues">
+  <section>
+    <h3>プレチェックイン（Day 0）</h3>
+    <p><time datetime="2027-02-19">2027年2月19日（金）</time></p>
+    <h4>さくらインターネット株式会社 沖縄オフィス</h4>
+    <p>SAKURA innobase Okinawa（さくらイノーベース沖縄）</p>
+    <p>沖縄県那覇市松山1-2-13 長谷工那覇ビル1F</p>
+    <p>ゆいレール県庁前駅から徒歩5分</p>
+    <div class="area-venue__actions"><a href="https://www.sakura.ad.jp/innobase/">公式アクセス案内</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=SAKURA+innobase+Okinawa+那覇市松山1-2-13&amp;travelmode=walking">会場への徒歩ルート</a><a href="https://www.google.com/maps/search/?api=1&amp;query=SAKURA+innobase+Okinawa+那覇市松山1-2-13">Google マップで場所を見る</a></div>
+  </section>
+  <section>
+    <h3>本会議</h3>
+    <p><time datetime="2027-02-20">2027年2月20日（土）</time></p>
+    <h4>桜坂劇場 ホールA</h4>
+    <p>沖縄県那覇市牧志3-6-10</p>
+    <p>ゆいレール牧志駅から徒歩6分</p>
+    <div class="area-venue__actions"><a href="https://sakura-zaka.com/?page_id=2">公式アクセス案内</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=桜坂劇場+那覇市牧志3-6-10&amp;travelmode=walking">会場への徒歩ルート</a><a href="https://www.google.com/maps/search/?api=1&amp;query=桜坂劇場+那覇市牧志3-6-10">Google マップで場所を見る</a></div>
+  </section>
+  <section>
+    <h3>オフィシャルパーティー</h3>
+    <p><time datetime="2027-02-20">2027年2月20日（土）</time></p>
+    <h4>わらゆい</h4>
+    <p>沖縄県那覇市牧志2-3-1 2F</p>
+    <p>ゆいレール牧志駅から徒歩5分</p>
+    <div class="area-venue__actions"><a href="https://warayui.owst.jp/">公式アクセス案内</a><a href="https://www.google.com/maps/dir/?api=1&amp;origin=桜坂劇場+那覇市牧志3-6-10&amp;destination=わらゆい+那覇市牧志2-3-1&amp;travelmode=walking">桜坂劇場からの徒歩ルート</a><a href="https://www.google.com/maps/search/?api=1&amp;query=わらゆい+那覇市牧志2-3-1">Google マップで場所を見る</a></div>
+  </section>
+</div>
+<p class="area-note">徒歩時間は各会場の公式案内に基づきます。宿泊先からの距離は場所によって異なるため、予約前に宿泊施設の住所を出発地としてルートをご確認ください。</p>
+</section>
 
 
 
-<p class="area-notes">※徒歩時間は各エリアの中心付近からの概算です。<br>
-※宿泊料金は日程や予約状況によって変動します。</p>
 
       </article>
       <a class="sponsor-back" href="{{ '/' | relative_url }}">トップへ戻る</a>

@@ -1,0 +1,13 @@
+<span class="area-map__labels" aria-hidden="true">
+  {% for area in site.data.area_guide %}
+  {% if area.number < 6 %}<span class="area-map__original-label-mask" data-area="{{ area.number }}"></span>{% endif %}
+  <span class="area-map__label" data-area="{{ area.number }}"><span class="area-map__number" data-area="{{ area.number }}">{{ area.number }}</span><strong>{{ area.name | remove: '周辺' | replace: '・', '・<br>' }}</strong></span>
+  {% endfor %}
+  <span class="area-map__station area-map__station--kencho">県庁前駅</span>
+  <span class="area-map__station area-map__station--miebashi">美栄橋駅</span>
+  <span class="area-map__station area-map__station--makishi">牧志駅</span>
+  <span class="area-map__station area-map__station--asato">安里駅</span>
+  <span class="area-map__venue area-map__venue--day0"><small>プレチェックイン会場</small><strong>SAKURA innobase<br>Okinawa</strong></span>
+  <span class="area-map__venue area-map__venue--main"><small>本会議会場</small><strong>桜坂劇場</strong></span>
+  <span class="area-map__venue area-map__venue--party"><small>オフィシャルパーティー</small><strong>わらゆい</strong></span>
+</span>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#191713"/>
+  <rect x="28" y="28" width="1144" height="574" rx="6" fill="none" stroke="#8b7342"/>
+  <g font-family="Hiragino Kaku Gothic ProN, sans-serif" fill="#e8ca86">
+    <text x="76" y="111" font-size="30" font-weight="bold">沖縄Ruby会議03</text>
+    <text x="76" y="231" font-size="62" font-weight="bold">会場・宿泊エリア案内</text>
+    <text x="78" y="294" font-size="26" fill="#e1d9c9">那覇・桜坂劇場へのアクセスと、6つの宿泊エリア</text>
+    <path d="M78 344H1122" stroke="#8b7342"/>
+    <g font-size="25" fill="#e1d9c9">
+      <text x="78" y="404">牧志・国際通り</text><text x="425" y="404">平和通り・市場本通り</text><text x="840" y="404">松尾</text>
+      <text x="78" y="461">美栄橋</text><text x="425" y="461">松山・久茂地</text><text x="840" y="461">安里・栄町</text>
+    </g>
+    <text x="78" y="550" font-size="24">2027年2月20日（土）</text>
+    <text x="1122" y="550" text-anchor="end" font-size="24">ruby.okinawa/okrk03</text>
+  </g>
+</svg>

@@ -193,3 +193,115 @@ body { font-size: 1rem; }
 /* Row headers retain the existing body-cell appearance. */
 .sponsor-table tbody th { font-weight: normal; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+/* 会場・宿泊エリア案内 */
+.area-contents { display: flex; flex-wrap: wrap; gap: 12px 24px; margin: 32px 0; padding: 20px 24px; border: 1px solid #655330; border-radius: 8px; }
+.area-page a { text-underline-offset: .25em; }
+.area-page a:focus-visible { outline: 2px solid #f4dc9d; outline-offset: 4px; }
+.area-page [id] { scroll-margin-top: 24px; }
+.area-venues { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; margin-top: 28px; }
+.area-venues > section, .area-card { padding: 1.25rem 24px; border: 1px solid #655330; border-radius: 8px; background: #191713; }
+.area-venues h3 { margin: 0 0 4px; font-size: 1.15rem; }
+.area-venues h4 { margin: 20px 0 12px; font-size: 1.15rem; line-height: 1.6; }
+.area-venues p { margin: 12px 0; }
+.area-note { font-size: .875rem; line-height: 1.8; }
+.area-number { display: inline-flex; align-items: center; justify-content: center; width: 1.6em; height: 1.6em; margin-right: .5em; border: 1px solid #a68a4b; border-radius: 50%; color: #e8ca86; font-size: .85em; line-height: 1; flex-shrink: 0; }
+.area-cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+.area-card h3 { display: flex; align-items: baseline; margin: 0; font-size: 1.25rem; line-height: 1.6; }
+.area-card__subtitle { margin: 8px 0 0; }
+.area-card dl { margin: 0 0 24px; }
+.area-card dt { margin-top: 20px; color: #e8ca86; font-weight: bold; font-size: .875rem; }
+.area-card dd { margin: 4px 0 0; }
+.teaser__area-link { margin: 20px 0 0; font-size: 1rem; }
+.teaser__area-link a { color: #e8ca86; text-underline-offset: .3em; }
+@media (max-width: 900px) {
+  .area-venues { grid-template-columns: 1fr; }
+}
+@media (max-width: 600px) {
+  .area-cards { grid-template-columns: 1fr; }
+  .area-contents { flex-direction: column; padding: 16px 20px; }
+  .area-venues > section, .area-card { padding: 1.25rem 20px; }
+}
+
+.area-map figcaption { margin-top: 12px; font-size: .875rem; }
+.area-map > a { display: block; border-radius: 8px; }
+[data-area="1"] { --area-color: #ff999d; }
+[data-area="2"] { --area-color: #ffc26c; }
+[data-area="3"] { --area-color: #bca69a; }
+[data-area="4"] { --area-color: #8dc8f3; }
+[data-area="5"] { --area-color: #b7a0ec; }
+[data-area="6"] { --area-color: #8cd6b1; }
+
+/* 元画像（3200×2224）の上192pxと下728pxを除き、地図部分を表示する。 */
+.area-map__crop { position: relative; aspect-ratio: 3200 / 1304; overflow: hidden; }
+.area-map__crop img { position: absolute; top: 0; left: 0; transform: translateY(-8.6330935252%); border-radius: 0; }
+.area-map__header { margin-bottom: 20px; }
+.area-map__header h3 { margin: 0 0 8px; }
+
+.area-number[data-area] { color: var(--area-color); border-color: var(--area-color); }
+.area-card[data-area] { border-color: var(--area-color); background-color: color-mix(in srgb, #191713 88%, var(--area-color) 12%); }
+
+.area-card { display: flex; flex-direction: column; }
+.area-page .area-card__map-button { display: flex; align-items: center; justify-content: center; min-height: 48px; margin-top: auto; padding: 12px 16px; border: 1px solid #d6b36b; border-radius: 6px; background: #d6b36b; color: #191713; font-weight: bold; line-height: 1.6; text-align: center; text-decoration: none; }
+.area-page .area-card__map-button:hover { background: #f4dc9d; color: #191713; }
+.area-page .area-card__map-button:focus-visible { outline: 2px solid #f4dc9d; outline-offset: 4px; }
+
+.area-card[data-area] h3, .area-card[data-area] dt { color: var(--area-color); }
+
+.area-card dt { display: flex; align-items: center; gap: .5em; }
+.area-card__icon { display: block; flex: 0 0 20px; width: 20px; height: 20px; }
+
+.area-venues > section { display: flex; flex-direction: column; }
+.area-venue__actions { display: grid; gap: 12px; margin-top: auto; padding-top: 16px; }
+.area-page .area-venue__actions a { display: flex; align-items: center; justify-content: center; min-height: 48px; padding: 12px 16px; border: 1px solid #d6b36b; border-radius: 6px; background: #d6b36b; color: #191713; font-weight: bold; line-height: 1.6; text-align: center; text-decoration: none; }
+.area-page .area-venue__actions a:hover { background: #f4dc9d; color: #191713; }
+.area-page .area-venue__actions a:focus-visible { outline: 2px solid #f4dc9d; outline-offset: 4px; }
+
+.area-venues h3 + p { margin-top: 0; }
+
+.area-map__number { flex-shrink: 0; display: flex; align-items: center; justify-content: center; width: clamp(20px, 3.5vw, 42px); aspect-ratio: 1; border: 2px solid #fff; border-radius: 50%; background: var(--area-color); color: #191713; font-size: clamp(13px, 2.2vw, 26px); font-weight: bold; line-height: 1; }
+
+/* 地図内の主要ラベルをHTMLで重ね、元画像より大きく表示する。 */
+.area-map__crop { container-type: inline-size; }
+.area-map__label, .area-map__station, .area-map__venue { position: absolute; box-sizing: border-box; color: #29251f; text-align: center; text-decoration: none; }
+.area-map__label { z-index: 1; display: flex; align-items: center; gap: .5cqw; min-height: max(12%, 24px); padding: .3cqw .5cqw; border: 2px solid var(--area-color); border-radius: .6cqw; background: #fff; font-size: 1.55cqw; line-height: 1.4; }
+.area-map__label:not([data-area="6"]) { width: max(13.5%, calc(24px + 9cqw)); gap: .35cqw; padding-inline: .3cqw; }
+.area-map__label strong { flex: 1; font-weight: bold; white-space: nowrap; }
+.area-map__label[data-area="1"] { left: 62%; top: 43%; }
+.area-map__label[data-area="2"] { left: 43.8%; top: 82%; }
+.area-map__label[data-area="3"] { left: 28%; top: 79.8%; }
+.area-map__label[data-area="4"] { left: 34%; top: 34%; }
+.area-map__label[data-area="5"] { left: 5.8%; top: 75.4%; }
+.area-map__label[data-area="6"] { left: 83%; top: 47.5%; width: 16%; }
+.area-map__station { padding: .1cqw .3cqw; background: #fff; color: #17649b; font-size: 1.6cqw; font-weight: bold; line-height: 1.4; white-space: nowrap; }
+.area-map__station--kencho { left: 17.4%; top: 70.4%; }
+.area-map__station--miebashi { left: 37.8%; top: 8.6%; }
+.area-map__station--makishi { left: 68.7%; top: 29%; }
+.area-map__station--asato { left: 87.4%; top: 39.2%; }
+.area-map__venue { background: #fcedeb; padding: .1cqw .3cqw; line-height: 1.3; font-size: 2cqw; }
+.area-map__venue strong, .area-map__venue small { display: block; }
+.area-map__venue small { color: #b52320; font-size: 1.25cqw; font-weight: bold; white-space: nowrap; }
+.area-map__venue--day0 { left: 1%; top: 22.4%; width: 18%; background: linear-gradient(to right, #fff 19.45%, #f1edf8 19.45%); }
+.area-map__venue--main { left: 65.6%; top: 66%; width: 10.5%; isolation: isolate; background: transparent; }
+.area-map__venue--main::before { content: ""; position: absolute; inset: 0; z-index: -1; background: #fcedeb; clip-path: polygon(18% 0, 100% 0, 100% 100%, 0 100%, 0 28%); }
+.area-map__venue--party { left: 52%; top: 25%; width: 14%; }
+
+.area-map__venue--day0 { line-height: 1.15; }
+.area-map__venue--day0 strong { font-size: 1.5cqw; white-space: nowrap; }
+.area-map__venue--party small { font-size: 1.1cqw; }
+
+/* 元画像の「懇親会会場」を、新しいラベルとは別に覆う。 */
+.area-map__labels::before { content: ""; position: absolute; left: 53.2%; top: 24.8%; width: 6.5%; height: 3.5%; background: #fcedeb; }
+
+
+@container (max-width: 500px) {
+  .area-map__label[data-area="1"] { top: 38%; }
+}
+
+/* 元画像のラベルは、表示ラベルの幅や位置とは独立して覆う。 */
+.area-map__original-label-mask { position: absolute; border-radius: .75cqw; }
+.area-map__original-label-mask[data-area="1"] { left: 62.2%; top: 48.7%; width: 12.8%; height: 9.3%; background: #fcedeb; }
+.area-map__original-label-mask[data-area="2"] { left: 44%; top: 82%; width: 15.7%; height: 9.5%; background: #fff4e1; }
+.area-map__original-label-mask[data-area="3"] { left: 29.3%; top: 79.8%; width: 12.5%; height: 9.5%; background: #f4eee6; }
+.area-map__original-label-mask[data-area="4"] { left: 41.7%; top: 16.2%; width: 12.6%; height: 9.6%; background: #e9f4fb; }
+.area-map__original-label-mask[data-area="5"] { left: 6.4%; top: 75.4%; width: 12.6%; height: 9.5%; background: #f1edf8; }
