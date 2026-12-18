@@ -39,6 +39,21 @@ body { font-size: 1rem; }
 .teaser__venue a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: .3em; }
 .teaser__venue a:hover { color: #f4dc9d; }
 .teaser__venue a:focus-visible { outline: 2px solid currentColor; outline-offset: 8px; }
+.teaser__registration {
+  display: inline-block;
+  width: min(100%, 280px);
+  margin-top: 24px;
+  padding: 12px;
+  border: 1px solid #d6b36b;
+  border-radius: 4px;
+  background-color: #b52c2f;
+  color: #fff4d6;
+  font: 700 18px/1.5 "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+  letter-spacing: .12em;
+  text-decoration: none;
+}
+.teaser__registration:hover { background-color: #922326; }
+.teaser__registration:focus-visible { outline: 2px solid #d6b36b; outline-offset: 5px; }
 .teaser-keynote { display: flex; flex-direction: column; align-items: center; gap: 16px; margin-top: 36px; }
 .teaser-keynote__label { margin: 0; font-size: clamp(14px, 3vw, 20px); letter-spacing: .16em; }
 .teaser-keynote__speaker { display: inline-flex; align-items: center; gap: 20px; color: #e1d9c9; text-decoration: none; }
