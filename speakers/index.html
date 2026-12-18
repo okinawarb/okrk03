@@ -1,0 +1,38 @@
+---
+layout: default
+body_class: sponsor-page speakers-page
+title: 出演者
+description: 沖縄Ruby会議03の基調講演スピーカーと登壇者をご紹介します。
+---
+{% include header.html %}
+<main class="sponsor-main">
+  <h1>出演者</h1>
+  <div class="speaker-grid">
+    <article class="speaker-card speaker-card--keynote" id="tompng">
+      <p class="speaker-card__role">主演</p>
+      <img class="speaker-card__image" src="{{ '/assets/images/speakers/tompng.webp' | relative_url }}" alt="ぺん！のプロフィール画像" width="200" height="200">
+      <div class="speaker-card__details">
+        <h3>ぺん！</h3>
+        <p class="speaker-card__handle">@tompng</p>
+        <div class="speaker-card__links">
+          <a href="https://x.com/tompng" target="_blank" rel="noopener noreferrer" aria-label="ぺん！のX（別タブ）">{% include icons/x-twitter.svg %}</a>
+          <a href="https://github.com/tompng" target="_blank" rel="noopener noreferrer" aria-label="ぺん！のGitHub（別タブ）">{% include icons/github.svg %}</a>
+        </div>
+      </div>
+    </article>
+      {% for speaker in site.data.poster_cast %}
+      <article class="speaker-card" id="{{ speaker.github | escape }}">
+        <img class="speaker-card__image" src="{{ speaker.image | relative_url }}" alt="{{ speaker.name | escape }}のプロフィール画像" width="200" height="200" loading="lazy">
+        <div class="speaker-card__details">
+          <h3>{{ speaker.name | escape }}</h3>
+          <p class="speaker-card__handle">@{{ speaker.x | escape }}</p>
+          <div class="speaker-card__links">
+            <a href="https://x.com/{{ speaker.x | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ speaker.name | escape }}のX（別タブ）">{% include icons/x-twitter.svg %}</a>
+            <a href="https://github.com/{{ speaker.github | escape }}" target="_blank" rel="noopener noreferrer" aria-label="{{ speaker.name | escape }}のGitHub（別タブ）">{% include icons/github.svg %}</a>
+          </div>
+        </div>
+      </article>
+      {% endfor %}
+  </div>
+  <a class="sponsor-back" href="{{ '/' | relative_url }}">トップページへ戻る</a>
+</main>

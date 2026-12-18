@@ -1,0 +1,36 @@
+- name: 合同会社春秋
+  plan: 松
+  url: https://www.shunju.io/
+  logo: shunju.svg
+- name: 株式会社 万葉
+  plan: 松
+  url: https://everyleaf.com/
+  logo: everyleaf.svg
+  description: 万葉は人間エンジニア力を武器に、RubyとAIでお客様のビジョン実現を支援しています。男女ともに働きやすい環境で、AI時代に必要とされる技術力を高めるように努めています。私たちと一緒に働きませんか？
+- name: Ruby on Railsチュートリアル
+  plan: 梅
+  url: https://railstutorial.jp/
+  logo: railstutorial.svg
+  description: |
+    認証・認可などのセキュリティ周りの基本を押さえておきたいエンジニアや学生、マネージャー職など、幅広い方々にご利用いただいている Ruby on Railsチュートリアルです！
+
+    法人向けにも、コンテンツのみのご利用から研修付きのサポートまで幅広く対応していますので、もしご興味あればお気軽にお問い合わせください！(＞人＜ )✨
+  details_url: https://railstutorial.jp/business
+  details_label: 法人向けサービス
+- name: 株式会社アジャイルウェア
+  plan: 梅
+  url: https://agileware.jp/
+  logo: agileware.svg
+- name: 株式会社コードタクト
+  plan: 梅
+  url: https://codetakt.com/
+  logo: codetakt.svg
+- name: freee株式会社
+  plan: 梅
+  url: https://jobs.freee.co.jp/engineers/
+  logo: freee.svg
+  description: freeeは、「スモールビジネスを、世界の主役に。」をミッションに掲げ、統合型経営プラットフォームを開発・提供し、だれもが自由に自然体で経営できる環境をつくることを目指しています。
+- name: 株式会社てへぺろ
+  plan: 梅
+  url: https://www.tehepero.co.jp/
+  logo: tehepero.svg

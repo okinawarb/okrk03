@@ -28,7 +28,7 @@ description: 記事の概要をここに書きます。
 
 ## 見出し
 
-[募集要項]({{ '/sponsors/' | relative_url }})
+[募集要項]({{ '/sponsors/prospectus/' | relative_url }})
 ```
 
 レイアウトは自動設定されます。記事は `/okrk03/news/sponsor-news/` に生成され、トップに最新6件、`/okrk03/news/` に全件が新しい順で表示されます。未来の日付の記事は通常のビルドでは表示されず、その日以降の再ビルド時に公開されます。

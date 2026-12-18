@@ -14,4 +14,4 @@ Markdownで本文を書けます。
 - お知らせしたい内容
 - 補足したい内容
 
-[スポンサー募集要項]({{ '/sponsors/' | relative_url }})
+[スポンサー募集要項]({{ '/sponsors/prospectus/' | relative_url }})

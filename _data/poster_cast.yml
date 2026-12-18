@@ -1,7 +1,41 @@
-# ポスター表示用の仮名。正式な登壇者決定後に差し替える。
-- name: 中村春樹
-- name: 小林明日香
-- name: ruby_shima
-- name: 松本悠介
-- name: aki_codes
-- name: 大城美月
+# 一般登壇者。基調講演のぺん！さんはトップページの主演欄に掲載。
+- name: Uchio Kondo
+  x: udzura
+  github: udzura
+  image: /assets/images/speakers/udzura.png
+- name: いとじゅん
+  x: itojum1230
+  github: itojum
+  image: /assets/images/speakers/itojum.jpg
+- name: NGT（ながた）
+  x: pyayy
+  github: ngtyuk
+  image: /assets/images/speakers/ngtyuk.jpg
+- name: 5hun
+  x: 5hun_s
+  github: 5hun-s
+  image: /assets/images/speakers/5hun-s.jpg
+- name: 元恒 冴基
+  x: daily_mototsune
+  github: saeki-mototsune
+  image: /assets/images/speakers/saeki-mototsune.jpg
+- name: yossi
+  x: Studio_In_se
+  github: yoshiakist
+  image: /assets/images/speakers/yoshiakist.jpeg
+- name: 金子雄一郎
+  x: spikeolaf
+  github: yui-knk
+  image: /assets/images/speakers/yui-knk.jpg
+- name: nori
+  x: se4weed_dev
+  github: se4weed
+  image: /assets/images/speakers/se4weed.jpg
+- name: ooharabucyou
+  x: ooharabucyou
+  github: kawahara
+  image: /assets/images/speakers/kawahara.jpg
+- name: 安川 要平
+  x: yasulab
+  github: yasulab
+  image: /assets/images/speakers/yasulab.jpg
